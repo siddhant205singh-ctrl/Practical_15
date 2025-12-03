@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serenity Beauty Spa</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <h1 class="logo">Serenity Beauty Spa</h1>
+            <nav class="main-nav">
+                <a href="#services">Services</a>
+                <a href="#booking">Book Online</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-inner">
+            <div>
+                <h2>Relax, Rejuvenate, and Reveal Your Best Self</h2>
+                <p>Professional skincare, hair, and spa treatments in a calm, welcoming space.</p>
+                <a class="btn" href="#booking">Book an Appointment</a>
+            </div>
+            <img src="https://picsum.photos/id/1005/700/450" alt="Spa treatment">
+        </div>
+    </section>
+
+    <main>
+        <section id="services" class="container services">
+            <h3>Our Services</h3>
+            <div class="service-grid">
+                <article class="service">
+                    <h4>Facials</h4>
+                    <p>Customized facials to deep-cleanse, hydrate, and brighten skin using professional products.</p>
+                    <p class="muted">30–90 minutes • From $45</p>
+                </article>
+                <article class="service">
+                    <h4>Massage Therapy</h4>
+                    <p>Relaxing Swedish, deep tissue, and hot stone massages to relieve tension and restore balance.</p>
+                    <p class="muted">30–90 minutes • From $40</p>
+                </article>
+                <article class="service">
+                    <h4>Hair & Styling</h4>
+                    <p>Haircuts, styling, color, and treatments performed by experienced stylists.</p>
+                    <p class="muted">From $30</p>
+                </article>
+                <article class="service">
+                    <h4>Manicure & Pedicure</h4>
+                    <p>Classic and spa manicures & pedicures with nail care and polish options.</p>
+                    <p class="muted">From $25</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="booking" class="container booking">
+            <h3>Book Online</h3>
+            <p>Choose your service and preferred date/time — we'll confirm your appointment by email.</p>
+            <form id="bookingForm" class="booking-form">
+                <label>
+                    Full name
+                    <input type="text" name="name" required>
+                </label>
+                <label>
+                    Email
+                    <input type="email" name="email" required>
+                </label>
+                <label>
+                    Service
+                    <select name="service" required>
+                        <option value="">Select a service</option>
+                        <option>Facial</option>
+                        <option>Massage</option>
+                        <option>Hair & Styling</option>
+                        <option>Manicure & Pedicure</option>
+                    </select>
+                </label>
+                <div class="row">
+                    <label>
+                        Date
+                        <input type="date" name="date" required>
+                    </label>
+                    <label>
+                        Time
+                        <input type="time" name="time" required>
+                    </label>
+                </div>
+                <label>
+                    Notes (optional)
+                    <textarea name="notes" rows="3"></textarea>
+                </label>
+                <button type="submit" class="btn">Request Booking</button>
+                <p id="bookingMessage" class="booking-message" aria-live="polite"></p>
+            </form>
+        </section>
+
+        <section id="gallery" class="container gallery">
+            <h3>Before & After Gallery</h3>
+            <p class="muted">Real client results. Swipe/compare to see transformations.</p>
+            <div class="gallery-grid">
+                <figure>
+                    <img src="hair-spa-after-before-1.webp" alt="Before - hair" loading="lazy">
+                    <figcaption>Hair spa</figcaption>
+                </figure>
+                <figure>
+                    <img src="facial.jpg" alt="After - hair" loading="lazy">
+                    <figcaption>Facial</figcaption>
+                </figure>
+                <figure>
+                    <img src="images.jpg" alt="Before - facial" loading="lazy">
+                    <figcaption></figcaption>
+                </figure>
+                <figure>
+                    <img src="images (1).jpg" alt="After - facial" loading="lazy">
+                    <figcaption>Skin tightening</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section id="contact" class="container contact">
+            <h3>Contact Us</h3>
+            <p>Email: <a href="mailto:hello_serenityspa@gmail.com">hello@serenityspa.example</a> • Phone: 9214556654</p>
+            <p>Address: Delhi NCR </p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; <span id="year"></span> Serenity Beauty Spa — All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

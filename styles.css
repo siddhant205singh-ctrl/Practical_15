@@ -1,0 +1,62 @@
+/* Basic, responsive styles for Serenity Beauty Spa */
+:root{
+    --accent:#c56fb0;
+    --accent-dark:#9a4d86;
+    --muted:#666;
+    --bg:#faf7fb;
+    --container:1100px;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+    margin:0;
+    font-family:system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+    color:#222;
+    background:var(--bg);
+    -webkit-font-smoothing:antialiased;
+}
+.container{max-width:var(--container);margin:0 auto;padding:1rem}
+.site-header{background:#fff;border-bottom:1px solid #eee}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:1rem}
+.logo{margin:0;font-size:1.25rem;color:var(--accent-dark)}
+.main-nav a{margin-left:1rem;color:#333;text-decoration:none}
+.hero{padding:2rem 0}
+.hero-inner{display:flex;gap:2rem;align-items:center}
+.hero-inner img{width:45%;border-radius:8px;object-fit:cover}
+.hero h2{margin:0 0 .5rem;font-size:1.9rem}
+.btn{display:inline-block;background:var(--accent);color:#fff;padding:.6rem 1rem;border-radius:6px;text-decoration:none;border:none;cursor:pointer}
+
+.services{padding:2rem 0}
+.service-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.service{background:#fff;padding:1rem;border-radius:8px;box-shadow:0 1px 4px rgba(0,0,0,.04)}
+.service h4{margin-top:0}
+.muted{color:var(--muted);font-size:.95rem}
+
+.booking{padding:2rem 0}
+.booking-form{display:grid;gap:.75rem;max-width:700px;background:#fff;padding:1rem;border-radius:8px;box-shadow:0 1px 6px rgba(0,0,0,.05)}
+.booking-form label{display:block;font-size:.95rem}
+.booking-form input,.booking-form select,.booking-form textarea{width:100%;padding:.5rem;border:1px solid #ddd;border-radius:6px;margin-top:.35rem}
+.booking-form .row{display:flex;gap:.75rem}
+.booking-form .row label{flex:1}
+.booking-message{color:green;margin-top:.25rem}
+
+.gallery{padding:2rem 0}
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+.gallery-grid figure{margin:0;background:#fff;border-radius:6px;overflow:hidden;position:relative}
+.gallery-grid img{width:100%;height:100%;display:block;object-fit:cover}
+.gallery-grid figcaption{position:absolute;left:8px;bottom:8px;background:rgba(0,0,0,.5);color:#fff;padding:.25rem .5rem;border-radius:4px;font-size:.85rem}
+
+.contact{padding:2rem 0}
+.site-footer{background:#fff;border-top:1px solid #eee;padding:1rem 0;margin-top:2rem}
+
+@media (max-width:800px){
+    .hero-inner{flex-direction:column}
+    .hero-inner img{width:100%}
+    .header-inner{flex-direction:column;align-items:flex-start}
+}
+
+@media (prefers-color-scheme:dark){
+    body{background:#0f0f12;color:#ddd}
+    .site-header,.site-footer,.service,.booking-form,.gallery-grid figure{background:#111}
+    .main-nav a{color:#ddd}
+}
